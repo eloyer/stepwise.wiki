@@ -1,5 +1,5 @@
 Welcome to the stepwise wiki!
 
-# Resources
+## Resources
 
 - API Reference
