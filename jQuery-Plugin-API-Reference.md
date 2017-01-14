@@ -1,10 +1,10 @@
 ## Loading Content
 
-There are a few different ways to get content into Stepwise.
+There are a variety of ways to get content into Stepwise--all of which result in the delivery of Stepwise XML to the plugin.
 
 ### Stepwise XML file or document
 
-Stepwise XML is the base format Stepwise understands--all of the other content input methods convert to it. You can load a Stepwise XML file directly by specifying the path to the file and the appropriate data type:
+You can load a Stepwise XML file directly by specifying the path to the file and the appropriate data type:
 
 ```javascript
 $("#output").stepwise({source:"story.xml", dataType:"xmlfile"});
