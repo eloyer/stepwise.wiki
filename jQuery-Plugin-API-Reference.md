@@ -16,9 +16,15 @@ To load a Stepwise XML document directly, just pass it in as the source paramete
 $("#output").stepwise({source:xmlDoc, dataType:"xml"});
 ```
 
-### Plain text
+### Plain text file or document
 
-Content creators will rarely want to author in XML directly, so Stepwise includes a plain text parser which converts every line into a discrete step:
+Content creators will rarely want to author in XML directly, so Stepwise includes a plain text parser which converts every line into a discrete step. To load a text file, specify the path to the file and use the "textfile" data type:
+
+```javascript
+$("#output").stepwise({source:"text-file.doc", datatype:"textfile"});
+```
+
+You can also load a string directly:
 
 ```javascript
 var str = "Hello" + "\n" + "world";
