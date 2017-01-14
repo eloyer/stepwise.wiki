@@ -20,6 +20,10 @@ $.fn.stepwise.getXMLFromSheet(sheetURL, function(xml) {
 });
 ```
 
+## Handling Output
+
+By default, Stepwise will output the visible content (if any) of individual steps to the DOM element referenced in the selector (in the examples above, the element with the id "output").
+
 ## Core
 - Stepwise
 - Score
