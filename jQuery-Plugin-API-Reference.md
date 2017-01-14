@@ -7,7 +7,7 @@ There are a variety of ways to get content into Stepwise--all of which result in
 You can load a Stepwise XML file directly by specifying the path to the file and the appropriate data type:
 
 ```javascript
-$("#output").stepwise({source:"my-script.xml", dataType:"xmlfile"});
+$("#output").stepwise({source:"myscript.xml", dataType:"xmlfile"});
 ```
 
 You can also pass a Stepwise XML document directly into the plugin by using the "xml" data type:
@@ -21,7 +21,7 @@ $("#output").stepwise({source:xmlDoc, dataType:"xml"});
 Content creators will rarely want to author in XML directly, so Stepwise includes a plain text parser which converts every line into a discrete step. To load a text file, specify the path to the file and use the "textfile" data type:
 
 ```javascript
-$("#output").stepwise({source:"my-script.txt", datatype:"textfile"});
+$("#output").stepwise({source:"myscript.txt", datatype:"textfile"});
 ```
 
 You can also load a string directly:
