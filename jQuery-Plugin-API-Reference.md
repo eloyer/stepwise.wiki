@@ -47,6 +47,21 @@ $.fn.stepwise.getXMLFromSheet(sheetURLOrId, function(xml) {
 
 By default, Stepwise will output the visible content (if any) of individual steps to the DOM element referenced in the selector (in the examples above, the element with the id "output").
 
+For more sophisticated output handling with minimal effort, you can use the Stepfade effect. Stepwise effects bundle commonly used functionality into discrete modules, and the Stepfade effect implements several convenient features.
+
+```javascript
+// Load the script and store the instance
+var stepwiseInstance;
+$("#output").stepwise({source:"myscript.xml", dataType:"xmlfile",
+	handleLoad: function(instance) { stepwiseInstance = instance; }
+});
+// Initialize the effect and bind it to the instance
+var stepfade = new $.fn.stepwise.effects.Stepfade();
+stepfade.bindToInstance(stepwiseInstance);
+// Bind the output of the effect to a DOM element
+window.stepfade.bindToElement($("#display"));
+```
+
 ## Core
 - Stepwise
 - Score
