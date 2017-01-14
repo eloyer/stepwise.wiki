@@ -1,26 +1,27 @@
-##Getting Started
+## Loading Content
 
-Here's a simple example:
+Stepwise content is written in the Stepwise XML format, and can be loaded directly:
 
 ```javascript
-// load the Stepwise document "story.xml" into the plugin and direct output to a div called "output"
-$("div#output").stepwise({source:"story.xml"});
-
-// store an instance of the plugin
-var stepwise = $("div#output").data("plugin_stepwise");
-
-// advance to the next step in the content whenever the mouse is clicked
-$(document).mousedown(function() { stepwise.nextStep(); });
+$().stepwise({source:"story.xml"});
 ```
 
-Now, whenever the mouse is clicked, `<div id="output">` will be updated with the content of the next step.
+Content creators, however, will rarely want to author in XML, and so Stepwise includes additional options for loading content. The simplest is the plain text parser, which converts every line into a separate step:
+
+```javascript
+$().stepwise({source:"Hello\nworld", datatype:"text"});
+```
+
+A more robust option is the Google Sheets parser, which converts a specially formatted Sheets document into Stepwise XML. This is the fastest way to author sophisticated Stepwise content.
 
 ## Core
 - Stepwise
 - Score
 - Step
 
+## Utilities
+- Sheets
+
 ## Effects
 - AbstractEffect
 - Stepfade
-- Sheets
