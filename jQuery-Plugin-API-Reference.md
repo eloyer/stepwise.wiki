@@ -1,6 +1,6 @@
 ## Loading Content
 
-There are a variety of ways to get content into Stepwise--all of which result in the delivery of Stepwise XML to the plugin.
+There are a variety of ways to get content into Stepwise.
 
 ### Stepwise XML file or document
 
