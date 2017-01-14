@@ -10,7 +10,7 @@ You can load a Stepwise XML file directly by specifying the path to the file and
 $("#output").stepwise({source:"story.xml", dataType:"xmlfile"});
 ```
 
-To load a Stepwise XML document directly, just pass it in as the source parameter, and use the "xml" data type:
+You can also pass a Stepwise XML document directly into the plugin by using the "xml" data type:
 
 ```javascript
 $("#output").stepwise({source:xmlDoc, dataType:"xml"});
