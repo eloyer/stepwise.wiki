@@ -35,7 +35,7 @@ $("#output").stepwise({source:str, datatype:"text"});
 
 A more robust option is the Google Sheets parser, which converts a specially formatted Sheets document into Stepwise XML. This is the fastest way to author sophisticated Stepwise content. 
 
-The document must first be published to the web in Google Sheets using File > Publish to the Web. You can pass in either the document's URL (it's actual URL, not its Publish to the Web URL) or its id.
+The document must first be published to the web in Google Sheets using File > Publish to the Web. You can pass in either the document's URL (its actual URL, not its Publish to the Web URL) or its id.
 
 ```javascript
 $.fn.stepwise.getXMLFromSheet(sheetURLOrId, function(xml) {
@@ -61,8 +61,8 @@ var stepfade = new $.fn.stepwise.effects.Stepfade();
 stepfade.bindToInstance(stepwiseInstance);
 
 // Bind output from specific characters to different DOM elements
-stepfade.bindCharacterToElement('amiri', $("#left-column"));
-stepfade.bindCharacterToElement('maya', $("#right-column"));
+stepfade.bindCharacterToElement("amiri", "#left-column");
+stepfade.bindCharacterToElement("maya", "#right-column");
 ```
 
 ## Core
