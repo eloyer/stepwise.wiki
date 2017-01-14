@@ -2,4 +2,4 @@ Welcome to the stepwise wiki!
 
 ## Resources
 
-- API Reference
+- jQuery Plugin API Reference
