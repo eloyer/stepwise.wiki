@@ -16,7 +16,7 @@ A more robust option is the Google Sheets parser, which converts a specially for
 
 ```javascript
 $.fn.stepwise.getXMLFromSheet(sheetURL, function(xml) {
-	window.stepworks.element.stepwise(source: xml, dataType: 'xml');
+	$("#output").stepwise(source: xml, dataType: 'xml');
 });
 ```
 
