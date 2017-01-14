@@ -58,8 +58,9 @@ $("#output").stepwise({source:"myscript.xml", dataType:"xmlfile",
 // Initialize the effect and bind it to the instance
 var stepfade = new $.fn.stepwise.effects.Stepfade();
 stepfade.bindToInstance(stepwiseInstance);
-// Bind the output of the effect to a DOM element
-window.stepfade.bindToElement($("#display"));
+// Bind output from specific characters to different DOM elements
+stepfade.bindCharacterToElement(instance.score.charactersById['amiri'], $("#left-column"));
+stepfade.bindCharacterToElement(instance.score.charactersById['maya'], $("#right-column"));
 ```
 
 ## Core
