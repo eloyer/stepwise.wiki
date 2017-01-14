@@ -1,4 +1,4 @@
-Welcome to the stepwise wiki!
+[Currently under construction...]
 
 ## Resources
 
