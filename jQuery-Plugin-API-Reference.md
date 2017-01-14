@@ -61,8 +61,8 @@ var stepfade = new $.fn.stepwise.effects.Stepfade();
 stepfade.bindToInstance(stepwiseInstance);
 
 // Bind output from specific characters to different DOM elements
-stepfade.bindCharacterToElement(instance.score.charactersById['amiri'], $("#left-column"));
-stepfade.bindCharacterToElement(instance.score.charactersById['maya'], $("#right-column"));
+stepfade.bindCharacterToElement('amiri', $("#left-column"));
+stepfade.bindCharacterToElement('maya', $("#right-column"));
 ```
 
 ## Core
