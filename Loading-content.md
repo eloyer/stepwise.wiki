@@ -1,4 +1,4 @@
-The base format for Stepwise content is Stepwise XML. However, there are a variety of convenient ways to get content into Stepwise apart from authoring Stepwise XML directly.
+The base format for Stepwise content is [Stepwise XML](). However, there are a variety of convenient ways to get content into Stepwise apart from authoring Stepwise XML directly.
 
 ## Plain text file or document
 
