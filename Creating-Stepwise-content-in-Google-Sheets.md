@@ -182,7 +182,7 @@ $sing: [content]|Directs the character in this column to sing the specified cont
 
 ### Using unsupported step types
 
-The Google Sheets parser will still pass through unsupported commands, if you want to include non-Stepwise instructions in your scripts to be parsed by a custom client. This is not recommended, as it makes your scripts less portable. For example `$setemotion: happy` in your spreadsheet will be parsed as `<setemotion>happy</setemotion>` and Stepwise will dutifully create a step of that type and trigger it on user input, even though it will have no effect within Stepwise itself.
+The Google Sheets parser will pass through unsupported commands. For example, `$setemotion: happy` in your spreadsheet will be parsed as `<setemotion>happy</setemotion>` and Stepwise will dutifully create a step of that type and trigger it on user input, even though it will have no effect within Stepwise itself. Use this approach sparingly, as it makes your scripts less portable to other clients.
 
 ## Specifying metadata
 
