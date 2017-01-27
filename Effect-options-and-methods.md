@@ -109,7 +109,7 @@ gibbermonoeasyfx|Mono, "easyfx" preset
 gibbermononoise|Mono, "noise" preset
 gibbermonolead|Mono, "lead" preset
 gibbermonobass|FM, "bass" preset
-gibberfmstabs|FM, "stabe" preset
+gibberfmstabs|FM, "stabs" preset
 gibberfmgong|FM, "gong" preset
 gibberfmdrum|FM, "drum" preset
 gibberfmdrum2|FM, "drum2" preset
