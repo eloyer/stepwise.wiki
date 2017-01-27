@@ -37,8 +37,8 @@ The finished example results in a four-step count the user can perform with keys
 
 ## Where to go from here
 
-- [Load more sophisticated scripts]()
-- [Learn more about the Stepwise XML format]()
-- [Creating Stepwise Content in Google Sheets]()
-- [Take greater control over output]()
-- [API Reference](jQuery-Plugin-API-Reference)
+- [Load more sophisticated scripts](Loading-content)
+- [Learn more about the Stepwise XML format](Stepwise-XML-Reference)
+- [Creating Stepwise Content in Google Sheets](Creating-Stepwise-content-in-Google-Sheets)
+- [Take greater control over output](Working-with-output)
+- [Using effects](Effect-options-and-methods)
