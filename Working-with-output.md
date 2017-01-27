@@ -10,6 +10,6 @@ $("#output").stepwise("1 2 3 and");
 
 For more robust output handling with minimal effort, you can use Stepwise effects. Effects bundle commonly used functionality into discrete modules, including the ability to direct output from individual characters to separate DOM elements.
 
-- [Effect options and methods]()
-- [Stepfade effect]()
-- [GibberSynth effect]()
+- [Effect options and methods](Effect-options-and-methods)
+- [Stepfade effect](Effect-options-and-methods#Stepfade)
+- [GibberSynth effect](Effect-options-and-methods#GibberSynth)
