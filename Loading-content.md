@@ -1,4 +1,4 @@
-The base format for Stepwise content is [Stepwise XML](). However, there are a variety of convenient ways to get content into Stepwise apart from authoring Stepwise XML directly.
+The base format for Stepwise content is [Stepwise XML](Stepwise-XML-Reference). However, there are a variety of convenient ways to get content into Stepwise apart from authoring Stepwise XML directly.
 
 ## Plain text file or document
 
@@ -24,7 +24,7 @@ $("#output").stepwise(["Hello there", "wonderful world"]);
 
 ## Google Sheets document
 
-A more robust option is the Google Sheets parser, which converts a [specially formatted Sheets document]() into Stepwise XML. This is the fastest way to author sophisticated Stepwise content. 
+A more robust option is the Google Sheets parser, which converts a [specially formatted Sheets document](Creating-Stepwise-content-in-Google-Sheets) into Stepwise XML. This is the fastest way to author sophisticated Stepwise content. 
 
 First, make sure you've made the Sheets module available to the page:
 
