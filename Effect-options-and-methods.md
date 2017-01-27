@@ -4,7 +4,7 @@ Stepwise effects provide more robust output handling with minimal effort. Effect
 
 These base options and methods are available to all effects (though for specific effects, some may be more relevant than others).
 
-### Options
+### <a name="AbstractEffectOptions"></a>Options
 
 Option|Description
 :--|:--
@@ -27,7 +27,7 @@ removeDisplayStepListener(listener)|Removes the given handler from the list of c
 unbindCharacterFromElement(characterId, element)|Removes the binding between the character with the given id and the specified element.
 unbindFromElement(element)|Removes any binding between all characters and the given element.
 
-# Stepfade effect
+# <a name="Stepfade"></a>Stepfade effect
 
 The Stepfade effect displays the content of each step with a jQuery fade in applied to a `<span>` element wrapping the step's content.
 
@@ -53,16 +53,16 @@ $("#output").stepwise({source:"myscript.xml", dataType:"xmlfile",
 
 ## Options
 
-These are in addition to the [base effect options]().
+These are in addition to the [base effect options](#AbstractEffectOptions).
 
 Option|Description
 :--|:--
 appendOnly|If `true`, then all steps will be treated as if their `append` property was set to `true`; new content will be added to old, instead of replacing it.
 fadeDuration|The length of the fade in milliseconds. Defaults to 250. 
 
-# GibberSynth effect
+# <a name="GibberSynth"></a>GibberSynth effect
 
-The GibberSynth effect makes the [Gibber.lib.js]() library and its synthesizers available to Stepwise. When a character whose id matches the name of a Gibber synth patch speaks a note name, that note will be played using the patch.
+The GibberSynth effect makes the [Gibber.lib.js](https://github.com/charlieroberts/gibber.lib) library and its synthesizers available to Stepwise. When a character whose id matches the name of a Gibber synth patch speaks a note name, that note will be played using the patch.
 
 GibberSynth supports General MIDI patch names like `baritonesax` as well as General MIDI family names like `chromaticpercussion` which are mapped (somewhat arbitrarily) to Gibber synth presets.
 
