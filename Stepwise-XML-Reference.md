@@ -1,5 +1,3 @@
-# Stepwise XML Reference
-
 Stepwise content is delivered in the Stepwise XML format.
 
 ## Root element and metadata
