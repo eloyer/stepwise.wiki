@@ -28,7 +28,7 @@ The `swing` attribute sets a multiplier value that is applied to any delay.
 
 ## Declaring characters
 
-Attributed actions in a Stepwise story must be linked to the characters that perform them. Each character is declared using a `<character>` element, and must have a unique `id` attribute. The contents of the `firstname` and `lastname` attributes will be concatenated when the name of the character is displayed (for example, when the [`useCharacterNames`]() option is set to `true` in an Effect).
+Attributed actions in a Stepwise story must be linked to the characters that perform them. Each character is declared using a `<character>` element, and must have a unique `id` attribute. The contents of the `firstname` and `lastname` attributes will be concatenated when the name of the character is displayed (for example, when the [`useCharacterNames`](Effect-options-and-methods#AbstractEffectOptions) option is set to `true` in an Effect).
 
 ```xml
 <character id="johnCarpenter" firstname="John" lastname="Carpenter"/> 
@@ -49,7 +49,7 @@ The `<setlocation>` action requires a reference to a predefined location. Locati
 
 ## Sequences
 
-Sequences are lists of [steps](), and every Stepwise story must have at least one. The sequence which occurs first in a Stepwise XML document will always be the first one played. Sequences are declared using the `<sequence>` element, and must have a unique `id` attribute.
+Sequences are lists of [steps](#Steps), and every Stepwise story must have at least one. The sequence which occurs first in a Stepwise XML document will always be the first one played. Sequences are declared using the `<sequence>` element, and must have a unique `id` attribute.
 
 ```xml
 <sequence id="introduction">
@@ -80,7 +80,7 @@ To cause a sequence to deliver its steps in random order (non-repeating until al
 </sequence>
 ```
 
-## Steps
+## <a name="Steps"></a>Steps
 
 A step is the basic unit of a Stepwise story. Each of the commands listed below can be used as a step within a Stepwise sequence.
 
@@ -195,7 +195,7 @@ A speech act which is sung by the attributed character. It's up to the client to
 <sing character="ellaFitzgerald">A tisket, a tasket,</sing>
 ```
 
-Learn about [setting the tone of speech acts]().
+Learn about [setting the tone of speech acts](#Tone).
 
 ### speak
 
@@ -205,7 +205,7 @@ A speech act performed by the attributed character. It's up to the client to det
 <speak character="motherSister">Mother Sister always watches!</speak>
 ```
 
-Learn about [setting the tone of speech acts]().
+Learn about [setting the tone of speech acts](#Tone).
 
 ### think
 
@@ -215,7 +215,7 @@ An act of thought performed by the attributed character. Considered an inwardly 
 <think character="homerSimpson">Mmmm... donuts.</think>
 ```
 
-Learn about [setting the tone of speech acts]().
+Learn about [setting the tone of speech acts](#Tone).
 
 ## Groups
 
@@ -230,7 +230,7 @@ A collection of steps can be triggered simultaneously using the `<group>` elemen
 </group>
 ```
 
-## Setting the tone of speech acts
+## <a name="Tone"></a>Setting the tone of speech acts
 
 Speech acts have tonality, represented by the `tone` attribute.
 
