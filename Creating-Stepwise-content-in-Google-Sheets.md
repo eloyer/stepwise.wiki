@@ -4,7 +4,10 @@ The philosophy behind the formatting is that, thinking of Stepwise as a kind of 
 
 Ultimately, the goal is to create a true Stepwise-based content sequencer application using this approach. If you're interested in helping with this effort, please [get in touch]().
 
-This page is about formatting your Google Sheets document for Stepwise. For details on loading Google Sheets documents into Stepwise, see the [Loading content]() section.
+Note: This page is about formatting your Google Sheets document for Stepwise. For details on loading Google Sheets documents into Stepwise, see the [Loading content]() section.
+
+[Example of a simple Google Sheets document for Stepwise](https://docs.google.com/spreadsheets/d/1O_ElMp0AYpQz3ro-DdI5iIWhjf9oRwGeJAtGW8oFk_c/pubhtml)
+[Example of a sophisticated Google Sheets document for Stepwise](https://docs.google.com/spreadsheets/d/1gBuuWhHtbrzwnbkV2gwlvNhA9aiAyvbKCfRW7Z5gK7c/pubhtml)
 
 ## Declaring characters
 
@@ -168,6 +171,7 @@ Not all Stepwise step types are supported by the Google Sheets parser. Here are 
 
 Command|Description
 :--|:--
+$sample: [sequence id]|Samples a step from the specified sequence.
 $setbackcolor: [CSS color]|Sets the current background color.
 $setdate: [date string]|Sets the current date and time.
 $setforecolor: [CSS color]|Sets the current foreground color.
