@@ -6,7 +6,7 @@
 
 These actions are like turning pages in a book. They're digital ways of saying "next, please." They carry an element of suspense, because we don't know exactly what we're going to get next, but also an element of performance, because while the author controls the "what," we control the "when."
 
-Stepwise is about building artful experiences around this simple mechanic of suspense and performance. It's a multimodal content sequencer. A library for one-button storytelling. 
+Stepwise is about building artful experiences around this simple mechanic of suspense and performance. It's a multimodal content sequencer, and a library for one-button storytelling. 
 
 Learn more about how Stepwise works:
 
