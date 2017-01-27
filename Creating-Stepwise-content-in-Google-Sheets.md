@@ -6,8 +6,8 @@ Ultimately, the goal is to create a true Stepwise-based content sequencer applic
 
 Note: This page is about formatting your Google Sheets document for Stepwise. For details on loading Google Sheets documents into Stepwise, see the [Loading content]() section.
 
-[Example of a simple Google Sheets document for Stepwise](https://docs.google.com/spreadsheets/d/1O_ElMp0AYpQz3ro-DdI5iIWhjf9oRwGeJAtGW8oFk_c/pubhtml)
-[Example of a sophisticated Google Sheets document for Stepwise](https://docs.google.com/spreadsheets/d/1gBuuWhHtbrzwnbkV2gwlvNhA9aiAyvbKCfRW7Z5gK7c/pubhtml)
+* [Example of a simple Google Sheets document for Stepwise](https://docs.google.com/spreadsheets/d/1O_ElMp0AYpQz3ro-DdI5iIWhjf9oRwGeJAtGW8oFk_c/pubhtml)
+* [Example of a sophisticated Google Sheets document for Stepwise](https://docs.google.com/spreadsheets/d/1gBuuWhHtbrzwnbkV2gwlvNhA9aiAyvbKCfRW7Z5gK7c/pubhtml)
 
 ## Declaring characters
 
