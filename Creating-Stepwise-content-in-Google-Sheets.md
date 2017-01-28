@@ -2,8 +2,8 @@ The Stepwise jQuery plugin can import specially formatted Google Sheets document
 
 The philosophy behind the formatting is that, thinking of Stepwise as a kind of multimodal, multitrack content sequencer, we treat each column of the spreadsheet like an individual "track" or content source—in Stepwise terms, a character.
 
-* [Example of a simple Google Sheets document for Stepwise](https://docs.google.com/spreadsheets/d/1O_ElMp0AYpQz3ro-DdI5iIWhjf9oRwGeJAtGW8oFk_c/pubhtml)
-* [Example of a sophisticated Google Sheets document for Stepwise](https://docs.google.com/spreadsheets/d/1gBuuWhHtbrzwnbkV2gwlvNhA9aiAyvbKCfRW7Z5gK7c/pubhtml)
+* [Example of a simple Google Sheets document for Stepwise](https://docs.google.com/spreadsheets/d/1O_ElMp0AYpQz3ro-DdI5iIWhjf9oRwGeJAtGW8oFk_c/edit#gid=0)
+* [Example of a sophisticated Google Sheets document for Stepwise](https://docs.google.com/spreadsheets/d/1gBuuWhHtbrzwnbkV2gwlvNhA9aiAyvbKCfRW7Z5gK7c/edit#gid=0)
 
 Ultimately, the goal is to create a true Stepwise-based content sequencer application using this approach. If you're interested in helping with this effort, please [get in touch](http://erikloyer.com/index.php/contact/).
 
