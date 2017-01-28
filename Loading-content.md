@@ -32,7 +32,7 @@ First, make sure you've made the Sheets module available to the page:
 <script type="text/javascript" src="js/utils/Sheets.js"></script>
 ```
 
-Your document must also be made public in Google Sheets using File > Publish to the Web. You can pass in either the document's URL (its actual URL, not its Publish to the Web URL) or its id.
+Your document must also be made public in Google Sheets using File > Publish to the Web. You can pass in either the document's URL or its id.
 
 ```javascript
 $.fn.stepwise.getXMLFromSheet(sheetURLOrId, function(xml) {
