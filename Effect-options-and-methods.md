@@ -69,7 +69,7 @@ GibberSynth supports General MIDI patch names like `baritonesax` as well as Gene
 To use this effect, first make sure you've made the it available to the page:
 
 ```javascript
-<script type="text/javascript" src="js/effects/GibberSynth"></script>
+<script type="text/javascript" src="js/effects/GibberSynth.js"></script>
 ```
 Here's a typical usage:
 
