@@ -144,6 +144,7 @@ These are in addition to the [base effect options]().
 
 Option|Description
 :--|:--
+clearHeight|A floating point value indicating how tall the element containing the text is allowed to get before it is cleared. A value of -1 means the element will never be cleared. Defaults to -1.
 fontRatio|A floating point value that is used when calculating the ideal number of “characters per line” (see the [plugin documentation]() for more about how this is used). Defaults to 0.78.
 maxFontSize|An integer value that indicates the maximum pixel font-size that the script can set. Defaults to 999.
 minCharsPerLine|An integer value that indicates the minimum number of characters to set per line. Headlines that have a character count smaller than this value are not given the slabText treatment. Defaults to 5.
