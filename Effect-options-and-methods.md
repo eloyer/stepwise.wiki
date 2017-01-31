@@ -1,9 +1,9 @@
 Stepwise effects provide more robust output handling with minimal effort. Effects bundle commonly used functionality into discrete modules, including the ability to direct output from individual characters to separate DOM elements.
 
-- [Abstract effect](AbstractEffect)
-- [GibberSynth effect](GibberSynth)
-- [Slabtext effect](Slabtext)
-- [Stepfade effect](Stepfade)
+- [Abstract effect](#AbstractEffect)
+- [GibberSynth effect](#GibberSynth)
+- [Slabtext effect](#Slabtext)
+- [Stepfade effect](#Stepfade)
 
 # <a name="AbstractEffect"></a>Abstract effect
 
