@@ -31,7 +31,7 @@ unbindFromElement(element)|Removes any binding between all characters and the gi
 
 The Stepfade effect displays the content of each step with a jQuery fade in applied to a `<span>` element wrapping the step's content.
 
-To use this effect, first make sure you've made the it available to the page:
+To use this effect, first make sure you've made it available to the page:
 
 ```javascript
 <script type="text/javascript" src="js/effects/Stepfade.js"></script>
