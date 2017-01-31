@@ -66,9 +66,10 @@ The GibberSynth effect makes the [Gibber.lib.js](https://github.com/charlierober
 
 GibberSynth supports General MIDI patch names like `baritonesax` as well as General MIDI family names like `chromaticpercussion` which are mapped (somewhat arbitrarily) to Gibber synth presets.
 
-To use this effect, first make sure you've made the it available to the page:
+To use this effect, first make sure you've made it and Gibber.lib.js available to the page:
 
 ```javascript
+<script type="text/javascript" src="js/libs/Gibber.lib.js"></script>
 <script type="text/javascript" src="js/effects/GibberSynth.js"></script>
 ```
 Here's a typical usage:
