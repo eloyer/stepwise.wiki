@@ -4,6 +4,7 @@ Stepwise effects provide more robust output handling with minimal effort. Effect
 - [GibberSynth effect](#GibberSynth)
 - [Slabtext effect](#Slabtext)
 - [Stepfade effect](#Stepfade)
+- [TonePiano effect](#TonePiano)
 
 # <a name="AbstractEffect"></a>Abstract effect
 
@@ -182,3 +183,29 @@ Option|Description
 :--|:--
 appendOnly|If `true`, then all steps will be treated as if their `append` property was set to `true`; new content will be added to old, instead of replacing it.
 fadeDuration|The length of the fade in milliseconds. Defaults to 250. 
+
+# <a name="TonePiano"></a> TonePiano effect
+
+The TonePiano effect uses the [Tone.js](https://github.com/Tonejs/Tone.js) framework to make a sampled piano instrument available to Stepwise. When a character named "piano" speaks a note name, that note will be played using the instrument. The piano samples were recorded by the [University of Iowa Electronic Music Studios](http://theremin.music.uiowa.edu/MIS.html).
+
+To use this effect, first make sure you've made it and Tone.js available to the page:
+
+```javascript
+<script type="text/javascript" src="js/libs/Tone.min.js"></script>
+<script type="text/javascript" src="js/effects/TonePiano.js"></script>
+```
+Here's a typical usage:
+
+```javascript
+// Load a script
+$("#output").stepwise({source:"myscript.xml", dataType:"xmlfile",
+	handleLoad: function(instance) {
+		// Initialize the effect and bind it to the instance
+		var tonePiano = new $.fn.stepwise.effects.TonePiano(
+			instance, 
+			{pathToSamples: 'stepwise/src/js/effects/samples/UIowaPiano/'}
+		);
+	}
+});
+
+```
