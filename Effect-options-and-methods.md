@@ -186,7 +186,7 @@ fadeDuration|The length of the fade in milliseconds. Defaults to 250.
 
 # <a name="TonePiano"></a> TonePiano effect
 
-The TonePiano effect uses the [Tone.js](https://github.com/Tonejs/Tone.js) framework to make a sampled piano instrument available to Stepwise. When a character named "piano" speaks a note name, that note will be played using the instrument. The piano samples were recorded by the [University of Iowa Electronic Music Studios](http://theremin.music.uiowa.edu/MIS.html).
+The TonePiano effect uses the [Tone.js](https://github.com/Tonejs/Tone.js) framework to make a sampled piano instrument available to Stepwise. When a character named "Piano" speaks a note name, that note will be played using the instrument. The piano samples were recorded by the [University of Iowa Electronic Music Studios](http://theremin.music.uiowa.edu/MIS.html).
 
 To use this effect, first make sure you've made it and Tone.js available to the page:
 
