@@ -209,3 +209,12 @@ $("#output").stepwise({source:"myscript.xml", dataType:"xmlfile",
 });
 
 ```
+
+## Options
+
+These are in addition to the [base effect options](#AbstractEffectOptions).
+
+Option|Description
+:--|:--
+supportsGeneralMIDI|If `true`, then all General MIDI instrument names will be mapped to the piano sound.
+sampleCount|The number of pitch classes to use in interpolating between samples. Minimum 1, maximum 4.
