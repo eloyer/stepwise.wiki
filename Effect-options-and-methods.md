@@ -37,7 +37,7 @@ unbindFromElement(element)|Removes any binding between all characters and the gi
 
 The GibberSynth effect makes the [Gibber.lib.js](https://github.com/charlieroberts/gibber.lib) library and its synthesizers available to Stepwise. When a character whose id matches the name of a Gibber synth patch speaks a note name, that note will be played using the patch.
 
-GibberSynth supports General MIDI patch names like `baritonesax` as well as General MIDI family names like `chromaticpercussion` which are mapped (somewhat arbitrarily) to Gibber synth presets.
+GibberSynth supports [General MIDI patch names](https://www.midi.org/specifications/item/gm-level-1-sound-set) like `baritonesax` as well as General MIDI family names like `chromaticpercussion` which are mapped (somewhat arbitrarily) to Gibber synth presets.
 
 To use this effect, first make sure you've made it and Gibber.lib.js available to the page:
 
