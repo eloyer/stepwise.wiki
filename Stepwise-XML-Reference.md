@@ -102,6 +102,14 @@ An empty step.
 <nothing/>
 ```
 
+### reset
+
+Resets the sequence with the given id back to its initial state.
+
+```xml
+<reset>denouement</reset>
+```
+
 ### setbackcolor
 
 Sets the background color for a story. This is a generic visual setting that can be interpreted in different ways by different clients; it is intended to allow story authors to have a general visual impact on the clients in which their story is played. It's up to the client to determine how to support specific color values, but matching the CSS spec is recommended.
