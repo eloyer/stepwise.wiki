@@ -171,11 +171,13 @@ Not all Stepwise step types are supported by the Google Sheets parser. Here are 
 
 Command|Description
 :--|:--
+$reset: [sequence id]|Resets the specified sequence to its initial state.
 $sample: [sequence id]|Samples a step from the specified sequence.
 $setbackcolor: [CSS color]|Sets the current background color.
 $setdate: [date string]|Sets the current date and time.
 $setforecolor: [CSS color]|Sets the current foreground color.
 $setmidcolor: [CSS color]|Sets the current mid color.
+$setsequence: [sequence id]|Makes the specified sequence the current sequence.
 $settime: [time string]|Sets the current date and time.
 $setweather: [weather condition id]|Sets the current weather conditions.
 $sing: [content]|Directs the character in this column to sing the specified content.
