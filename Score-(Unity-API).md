@@ -24,7 +24,7 @@ pulsesPerBeat|float|The number of subdivisions in each beat of the story.
 secondaryCredits|string|The secondary creators of the story, if available.
 sequenceIndex|int|The index of the currently playing sequence.
 sequenceQueue|List<[Sequence](Sequence-%28Unity-API%29)>|A list of the next sequences in line to be activated.
-sequences|[Sequence](Sequence-%28Unity-API%29)[]|An array of all of the Sequences in the story.
+sequences|[Sequence](Sequence-%28Unity-API%29)[]|An array of all of the sequences in the story.
 sequencesById|Hashtable|All of the story's sequences, indexed by id.
 swing|float|The current swing value of the beat, from 0.0 to 1.0.
 title|string|The title of the story, if available.
@@ -41,7 +41,7 @@ Creates a new Score object with default settings.
 
 #### new Score(string text)
 
-Creates a new [Score](Score-%28Unity-API%29) object, attempting to parse the given string first as Stepwise XML, and then as a line-delimited plain text script.
+Creates a new [Score](Score-%28Unity-API%29) object, attempting to parse the given string first as [Stepwise XML](Stepwise-XML-Reference), and then as a line-delimited plain text script.
 
 #### new Score(XMLElement xml)
 
