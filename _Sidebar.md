@@ -10,5 +10,6 @@
 ## Stepwise for Unity
 
 - [Getting started with Stepwise for Unity](Getting-started-with-Stepwise-for-Unity)
+- [Building your own Stepwise client in Unity](Building-your-own-Stepwise-client-in-Unity)
 - [Stepwise XML Reference](Stepwise-XML-Reference)
 - [Stepwise Unity API Reference](Stepwise-Unity-API-Reference)
