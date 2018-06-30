@@ -21,7 +21,9 @@ In general it is recommended that you build your Stepwise clients in as generali
 #### Basic Step commands you may want to handle
 Note that the [Conductor](Conductor-%28Unity-API%29) component handles all of the internal mechanics of these commands, but you may want to trigger related behavior in your views.
 
-```
+Here is some sample code for handling Step commands:
+
+```C#
 public virtual void HandleStepExecuted( Step step ) {
   Character character = step.target as Character;
   // character.visible is whether the character's actions are meant to be visible to the user
@@ -35,6 +37,8 @@ public virtual void HandleStepExecuted( Step step ) {
   }
 }
 ```
+
+And here's a set of officially supported Step commands you may want to handle:
 
 Command|Description|Target|Content|Other properties
 :--|:--|:--|:--|:--
