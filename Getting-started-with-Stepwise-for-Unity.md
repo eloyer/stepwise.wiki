@@ -22,4 +22,18 @@ In addition, the StepworksCatalog scene includes a plain text input option, to d
 
 Note that one way to create more complex stories is to visit the Stepworks website and use its [Google Sheets authoring](Creating-Stepwise-content-in-Google-Sheets) features. Every time a Google Sheets script is loaded into the Stepworks website, the [Stepwise XML](Stepwise-XML-Reference) script that results is output to the console of the web browser. The script can be copied from there and pasted into a text file in your Unity project.
 
+## Building your own Stepwise client
+
+Any Stepwise client needs to be able to do three things: load a story, trigger steps, and respond to steps once they are triggered.
+
+### Loading a story
+
+The Conductor component is the base Stepwise component, the one that handles loading stories. You can load a story into this component either by dragging a TextAsset (in either Stepwise XML or plain text formats) into it's DataFile slot in the inspector, or by issuing a Load command on a Conductor instance with either a TextAsset or string in Stepwise XML or plain text formats. Plain text will be parsed into line-delimited steps.
+
+When loading begins, the Conductor component will fire an OnScoreLoading event. If loading is successful, the component will fire an OnScorePrepared event.
+
+### Triggering steps
+
+To trigger the next step in 
+
 For more details on using Stepwise in your Unity project, check the [[Stepwise Unity API Reference|Stepwise-Unity-API-Reference]].
