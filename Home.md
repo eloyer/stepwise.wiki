@@ -19,5 +19,5 @@ Learn more about how Stepwise works:
 ## Reference
 
 - [Stepwise XML Reference](Stepwise-XML-Reference)
-- [Stepwise API Reference](Stepwise-API-Reference)
+- [Stepwise Javascript API Reference](Stepwise-API-Reference)
 - [Effect options and methods](Effect-options-and-methods)
