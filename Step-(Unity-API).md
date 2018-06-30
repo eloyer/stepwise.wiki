@@ -1,4 +1,4 @@
-The Sequence object manages a group of step objects which are to be triggered successively. Sequence objects contain the bulk of the content of a story as a series of Steps. Sequences can shuffle or repeat, and a given story can draw upon multiple sequences simultaneously, non-linearly, or in any number of ways.
+A Step object represents an action or group of actions taken by a Character, and are primarily comprised of a command (the kind of action being taken), content (the action itself), and a target (usually the character undertaking the action). Some commands, like speaking or singing, are intended to have a visible effect, while others, like switching to a new sequence, are not. Your custom Stepwise client will need to parse each step and determine what action to take based upon its characteristics—what kind of action it is, who is doing it, etc.
 
 ### Public Properties
 
