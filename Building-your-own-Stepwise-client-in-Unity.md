@@ -18,8 +18,23 @@ Once your step handler is up and running, you'll want to parse incoming steps as
 
 In general it is recommended that you build your Stepwise clients in as generalizable a way as possible—avoid the temptation to hard-code specific features to specific scripts, especially if you're planning to use Stepwise to allow users to load new stories from third-party sources, or create their own stories. Your project will be more versatile and valuable to users the more open it is to their content and the content of others.
 
-#### Basic commands you may want to handle
+#### Basic Step commands you may want to handle
 Note that the [Conductor](Conductor-%28Unity-API%29) component handles all of the internal mechanics of these commands, but you may want to trigger related behavior in your views.
+
+```
+public virtual void HandleStepExecuted( Step step ) {
+  Character character = step.target as Character;
+  // character.visible is whether the character's actions are meant to be visible to the user
+  if (character.visible) {
+    switch (step.command) {
+    case "speak":
+      // step.content is the words being spoken
+      // step.append is whether the words displayed should be added to those already spoken
+      break;	
+    }
+  }
+}
+```
 
 Command|Description|Target|Content|Other properties
 :--|:--|:--|:--|:--
