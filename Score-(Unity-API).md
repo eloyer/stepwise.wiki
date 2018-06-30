@@ -6,7 +6,7 @@ Property|Type|Description
 :--|:--|:--
 backColor|Color|The current background color of the story.
 beatsPerMinute|float|The tempo of the current story.
-characters|[Character](Character-%28Unity-API%29]])[]|An array of all of the characters (visible or not) in the story.
+characters|[Character](Character-%28Unity-API%29)[]|An array of all of the characters (visible or not) in the story.
 charactersById|Hashtable|All of the story's characters, indexed by id.
 currentDate|DateTime|The current diagetic date of the story.
 currentLocation|Location|The current location in which the story is taking place.
