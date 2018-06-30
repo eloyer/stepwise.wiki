@@ -21,3 +21,8 @@ Many of the Stepworks stories contain features which are too complex for this si
 In addition, the StepworksCatalog scene includes a plain text input option, to demonstrate how users can create their own simple stories. At present, the plain text parser can only create simple linear looping stories, but this will likely be expanded in future.
 
 Note that one way to create more complex stories is to visit the Stepworks website and use its [Google Sheets authoring](Creating-Stepwise-content-in-Google-Sheets) features. Every time a Google Sheets script is loaded into the Stepworks website, the [Stepwise XML](Stepwise-XML-Reference) script that results is output to the console of the web browser. The script can be copied from there and pasted into a text file in your Unity project.
+
+## Where to go from here
+
+* [Building your own Stepwise client in Unity](Building-your-own-Stepwise-client-in-Unity)
+* [Stepwise Unity API Reference](Stepwise-Unity-API-Reference)
