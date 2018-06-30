@@ -1,5 +1,5 @@
 * Character
-* [Conductor](Stepwise-Unity-API-Conductor)
+* [Conductor](Conductor)
 * Location
 * Score
 * SpeechTone
