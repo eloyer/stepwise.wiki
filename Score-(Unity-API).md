@@ -1,4 +1,4 @@
-The Score object manages the content and state of the current story, and is instantiated whenever a new script is loaded. It contains the major objects that define the story: Characters, Sequences, and Locations. It also defines the duration of the basic metric unit of the story: the pulse.
+The Score object manages the content and state of the current story, and is instantiated whenever a new script is loaded. It contains the major objects that define the story: [[Characters|Character-(Unity-API)]], [[Sequences|Sequence-(Unity-API)]], and [[Locations|Location-(Unity-API)]]. It also defines the duration of the basic metric unit of the story: the pulse.
 
 ### Public Properties
 
@@ -6,7 +6,7 @@ Property|Type|Description
 :--|:--|:--
 backColor|Color|The current background color of the story.
 beatsPerMinute|float|The tempo of the current story.
-characters|Character[]|An array of all of the characters (visible or not) in the story.
+characters|[Character](Characters-%28Unity-API%29]])[]|An array of all of the characters (visible or not) in the story.
 charactersById|Hashtable|All of the story's characters, indexed by id.
 currentDate|DateTime|The current diagetic date of the story.
 currentLocation|Location|The current location in which the story is taking place.
