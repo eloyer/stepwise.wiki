@@ -1,5 +1,3 @@
-[Stepwise Wiki](https://github.com/eloyer/stepwise/wiki)
-
 ## Stepwise in the browser
 - [Getting started with the Stepwise jQuery plugin](Getting-started-with-the-Stepwise-jQuery-plugin)
 - [Loading content](Loading-content)
