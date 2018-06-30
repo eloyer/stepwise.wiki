@@ -9,11 +9,11 @@ firstName|string|The character's first name.
 fullName|string|The character's full name.
 id|string|The id of the character.
 lastName|string|The character's last name.
-parentScore|[Score](Score-%28Unity-API%29)|The Score that contains this character.
+parentScore|[Score](Score-%28Unity-API%29)|The [Score](Score-%28Unity-API%29) that contains this character.
 visible|bool|If true, actions taken by this character should be perceptible by the user.
 
 ### Constructor
 
 #### new Character(XMLElement xml, Score score)
 
-Creates a new Character from the given [Stepwise XML](Stepwise-XML-Reference), owned by the given Score.
+Creates a new Character from the given [Stepwise XML](Stepwise-XML-Reference), owned by the given [Score](Score-%28Unity-API%29).
