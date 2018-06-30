@@ -8,4 +8,5 @@
 
 - [Stepwise XML Reference](Stepwise-XML-Reference)
 - [Stepwise JavaScript API Reference](Stepwise-JavaScript-API-Reference)
+- [Stepwise Unity API Reference](Stepwise-Unity-API-Reference)
 - [Effect options and methods](Effect-options-and-methods)
