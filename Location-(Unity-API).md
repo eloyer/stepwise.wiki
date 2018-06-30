@@ -15,4 +15,4 @@ parentScore|Score|The Score that contains this location.
 
 #### new Location(XMLElement xml, Score score)
 
-Creates a new Location from the given Stepwise XML, owned by the given Score.
+Creates a new Location from the given [Stepwise XML](Stepwise-XML-Reference), owned by the given Score.
