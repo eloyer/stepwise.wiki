@@ -11,11 +11,11 @@ score|[Score](Score-%28Unity-API%29)|Manages execution of the currently loaded s
 
 #### Load(TextAsset file)
 
-Attempts to load the given text file as a Stepwise script. The file's contents will first be parsed as Stepwise XML, and if that fails, then as a plain text file where line breaks are used to delimit steps.
+Attempts to load the given text file as a Stepwise script. The file's contents will first be parsed as [Stepwise XML](Stepwise-XML-Reference), and if that fails, then as a plain text file where line breaks are used to delimit steps.
 
 #### Load(string text)
 
-Attempts to load the given string as a Stepwise script. The string will first be parsed as Stepwise XML, and if that fails, then as a plain text file where line breaks are used to delimit steps.
+Attempts to load the given string as a Stepwise script. The string will first be parsed as [Stepwise XML](Stepwise-XML-Reference), and if that fails, then as a plain text file where line breaks are used to delimit steps.
 
 #### Reset()
 
