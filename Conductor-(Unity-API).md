@@ -1,11 +1,11 @@
-To use Stepwise in your Unity project, at a minumum you'll need to add the Conductor component to a game object. It allows you to load stories, and contains the Score object, the brains of the currently loaded story.
+To use Stepwise in your Unity project, at a minumum you'll need to add the Conductor component to a game object. It allows you to load stories, and contains the [[Score|Score-(Unity-API)]] object, the brains of the currently loaded story.
 
 ### Public Properties
 
 Property|Type|Description
 :--|:--|:--
 dataFile|TextAsset|If you drag a TextAsset into this property slot in the Conductor's inspector, the Conductor will attempt to load it automatically on startup.
-score|Score|Manages execution of the currently loaded story.
+score|[[Score|Score-(Unity-API)]]|Manages execution of the currently loaded story.
 
 ### Public Methods
 
@@ -43,7 +43,7 @@ public virtual void HandleScoreLoading(Conductor conductor) {
 
 #### OnScorePrepared
 
-This event is called when a new script has successfully been loaded into the Score. You can subscribe to this event as follows:
+This event is called when a new script has successfully been loaded into the [[Score|Score-(Unity-API)]]. You can subscribe to this event as follows:
 
 ```C#
 void Start() {
