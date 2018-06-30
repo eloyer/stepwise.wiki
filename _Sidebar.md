@@ -7,5 +7,5 @@
 ## Reference
 
 - [Stepwise XML Reference](Stepwise-XML-Reference)
-- [Stepwise API Reference](Stepwise-API-Reference)
+- [Stepwise JavaScript API Reference](Stepwise-API-Reference)
 - [Effect options and methods](Effect-options-and-methods)
