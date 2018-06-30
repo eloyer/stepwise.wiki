@@ -2,6 +2,7 @@
 * [[Conductor|Conductor-(Unity-API)]]
 * [[Location|Location-(Unity-API)]]
 * [[Score|Score-(Unity-API)]]
+* [[Sequence|Sequence-(Unity-API)]]
 * [[SpeechTone|SpeechTone-(Unity-API)]]
 * [[Step|Step-(Unity-API)]]
 * [[TemperatureUnits|TemperatureUnits-(Unity-API)]]
