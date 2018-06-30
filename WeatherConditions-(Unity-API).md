@@ -1,0 +1,11 @@
+* WeatherConditions.CLEAR
+* WeatherConditions.DRIZZLE
+* WeatherConditions.LIGHTRAIN
+* WeatherConditions.RAIN
+* WeatherConditions.HEAVYRAIN
+* WeatherConditions.THUNDERSTORM
+* WeatherConditions.SNOW
+* WeatherConditions.ATMOSPHERE
+* WeatherConditions.CLOUDS
+* WeatherConditions.EXTREME
+* WeatherConditions.ADDITIONAL
