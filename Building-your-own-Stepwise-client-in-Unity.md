@@ -14,7 +14,28 @@ To trigger the next step in the story, call NextStep() on the [Conductor](Conduc
 
 Because steps can contain other steps, trigger steps in other sequences, or even trigger entirely new sequences, calling NextStep() on the [Conductor](Conductor-%28Unity-API%29) component may result in more than step being executed at once. To handle each step as it is executed, you will need to subscribe to the Step.OnStepExecuted event (see the documentation for [Step](Step-%28Unity-API%29) for an example of how to subscribe to this event).
 
-Once your step handler is up and running, you'll want to parse incoming steps as they are executed, taking action based on their commands, properties, and contents. For example, if you receive a "speak" command tied to a given character, you may want to display a speech balloon over that character's head, with the contents of the step shown inside. Of course, there are many other ways to respond to steps, but in general it is recommended that you build your Stepwise clients in as generalizable a way as possible—avoid the temptation to hard-code specific features to specific scripts, especially if you're planning to use Stepwise to allow users to load new stories from third-party sources, or create their own stories. Your project will be more versatile and valuable to users the more open it is to their content and the content of others.
+Once your step handler is up and running, you'll want to parse incoming steps as they are executed, taking action based on their commands, properties, and contents. For example, if you receive a "speak" command tied to a given character, you may want to display a speech balloon over that character's head, with the contents of the step shown inside. 
+
+In general it is recommended that you build your Stepwise clients in as generalizable a way as possible—avoid the temptation to hard-code specific features to specific scripts, especially if you're planning to use Stepwise to allow users to load new stories from third-party sources, or create their own stories. Your project will be more versatile and valuable to users the more open it is to their content and the content of others.
+
+#### Basic commands you may want to handle
+
+Command|Description|Target|Content|Other properties
+:--|:--|:--|:--|:--
+option|Creates an interactive option the user can choose, resulting either in opening a URL or jumping to a new Sequence.|Character issuing the command |Display name of the narrate|A speech act.|Generic Character|The words to be spoken|The `tone` property indicates the expressive quality (dynamics) of the speech act.
+option|The `type` property can be either "url" or "sequence". If the latter, then the `destination` property contains the destination Sequence object.
+setbackcolor|Sets the story's background color (your client can interpret this how you wish).|Character issuing the command|CSS color
+setforecolor|Sets the story's foreground color (your client can interpret this how you wish).|Character issuing the command |CSS color
+setmidcolor|Sets the story's middle ground color (your client can interpret this how you wish).|Character issuing the command |CSS color
+sing|A instance of singing.|Character issuing the command|The words or notes to be sung.|The `tone` property indicates the expressive quality (dynamics) of the singing.
+speak|A speech act.|Character issuing the command|The words to be spoken|The `tone` property indicates the expressive quality (dynamics) of the speech act.
+setdate|Sets the current date.|Character issuing the command|The date, in a format that can be parsed by the DateTime object.
+setlocation|Sets the current location.|The new Location|The id of the location.
+setsequence|Sets the current sequence.|Thew new Sequence|The id of the new Sequence|The `atDate` property indicates the current date when the new Sequence starts. The `autostart` property indicates whether the new Sequence will play its first step immediately.
+settemperature|Sets the current temperature in the story.|Character issuing the command|The decimal temperature value.|The `units` property indicates whether the temperature is specified in Fahrenheit or Celsius.
+settime|Sets the current time.|Character issuing the command|The time, in a format that can be parsed by the DateTime object.
+setweather|Sets the current weather conditions.|Character issuing the command|The weather conditions.|
+think|An act of thought.|Character issuing the command|The words to be thought|The `tone` property indicates the expressive quality (dynamics) of the thought.
 
 ### User-created stories
 
