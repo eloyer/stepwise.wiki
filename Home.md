@@ -20,6 +20,6 @@ Learn more about how Stepwise works:
 
 ## Stepwise for Unity
 
-- Getting started with Stepwise for Unity
+- [Getting started with Stepwise for Unity](Getting-started-with-Stepwise-for-Unity)
 - [Stepwise XML Reference](Stepwise-XML-Reference)
 - [Stepwise Unity API Reference](Stepwise-Unity-API-Reference)
