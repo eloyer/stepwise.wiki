@@ -5,7 +5,7 @@ To use Stepwise in your Unity project, at a minumum you'll need to add the Condu
 Property|Type|Description
 :--|:--|:--
 dataFile|TextAsset|If you drag a TextAsset into this property slot in the Conductor's inspector, the Conductor will attempt to load it automatically on startup.
-score|[[Score|Score-(Unity-API)]]|Manages execution of the currently loaded story.
+score|[Score](Score-%28Unity-API%29)|Manages execution of the currently loaded story.
 
 ### Public Methods
 
