@@ -19,6 +19,7 @@ Once your step handler is up and running, you'll want to parse incoming steps as
 In general it is recommended that you build your Stepwise clients in as generalizable a way as possible—avoid the temptation to hard-code specific features to specific scripts, especially if you're planning to use Stepwise to allow users to load new stories from third-party sources, or create their own stories. Your project will be more versatile and valuable to users the more open it is to their content and the content of others.
 
 #### Basic commands you may want to handle
+Note that the [Conductor](Conductor-%28Unity-API%29) component handles all of the internal mechanics of these commands, but you may want to trigger related behavior in your views.
 
 Command|Description|Target|Content|Other properties
 :--|:--|:--|:--|:--
@@ -36,6 +37,10 @@ settemperature|Sets the current temperature in the story.|Character issuing the 
 settime|Sets the current time.|Character issuing the command|The time, in a format that can be parsed by the DateTime object.
 setweather|Sets the current weather conditions.|Character issuing the command|The weather conditions.|
 think|An act of thought.|Character issuing the command|The words to be thought|The `tone` property indicates the expressive quality (dynamics) of the thought.
+
+#### Additional commands
+
+Some Stepworks stories may contain additional commands not listed here. These are not yet officially supported by Stepwise, but may be in common use and therefore worth supporting—it's up to you.
 
 ### User-created stories
 
