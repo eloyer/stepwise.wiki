@@ -1,4 +1,4 @@
-## Stepwise for the Web
+## Stepwise in the browser
 - [Getting started with the Stepwise jQuery plugin](Getting-started-with-the-Stepwise-jQuery-plugin)
 - [Loading content](Loading-content)
 - [Creating Stepwise content in Google Sheets](Creating-Stepwise-content-in-Google-Sheets)
