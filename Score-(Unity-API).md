@@ -30,7 +30,7 @@ swing|float|The current swing value of the beat, from 0.0 to 1.0.
 title|string|The title of the story, if available.
 triggerTime|float|Time at which the last NextStep() command was issued.
 version|int|The story's version number, if available.
-parentConductor|[Conductor](Conductor-%28Unity-API%29)|The Conductor which manages this Score.
+parentConductor|[Conductor](Conductor-%28Unity-API%29)|The [Conductor](Conductor-%28Unity-API%29) which manages this Score.
 pulse|float|The duration of a single pulse, in milliseconds.
 
 ### Constructor
