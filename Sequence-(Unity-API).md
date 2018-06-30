@@ -9,7 +9,7 @@ grouping|string|The grouping pattern for the sequence.
 id|string|The unique id of the sequence.
 isCompleted|bool|If true, the sequence has played all of its steps in the current repeat.
 isExhausted|bool|If true, the sequence has played all of its repeats.
-parentScore|[Score](Score-%28Unity-API%29)|The Score that contains this sequence.
+parentScore|[Score](Score-%28Unity-API%29)|The [Score](Score-%28Unity-API%29) that contains this sequence.
 percentCompleted|float|The percentage of steps that have been played in the current repeat.
 repeat|bool|If true, the sequence will repeat.
 shuffle|bool|If true, the sequence will play its steps randomly.
