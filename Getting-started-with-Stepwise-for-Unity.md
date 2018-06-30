@@ -2,7 +2,7 @@ To use Stepwise in your Unity project, at a minimum you'll need to add the [[Con
 
 ## HelloWorld Scene
 
-This very simple implementation of Stepwise includes a Stepwise game object with a Conductor component that is pre-filled with a simple Stepwise XML "Hello World" script. The script will be loaded automatically when the scene starts. You can also leave the Data File slot empty and load a script from code, either from plain text or Stepwise XML, using the Conductor object's Load methods.
+This very simple implementation of Stepwise includes a Stepwise game object with a Conductor component that is pre-filled with a simple Stepwise XML "Hello World" script. The script will be loaded automatically when the scene starts. You can also leave the Data File slot empty and load a script from code, in either plain text or Stepwise XML formats, using the Conductor object's Load methods.
 
 That same game object also includes a StepLogger component which updates two fields in the scene's Canvas object to indicate the current status of the story and its output. Check the source of the StepLogger to see how to subscribe to important Stepwise events like OnScoreLoading, OnScorePrepared, and most important, OnStepExecuted.
 
