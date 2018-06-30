@@ -1,3 +1,7 @@
+## Installation
+
+First, install the Stepwise for Unity package, located in this repository at src/Unity/StepwiseForUnity_[version num].unitypackage.
+
 To use Stepwise in your Unity project, at a minimum you'll need to add the [[Conductor|Conductor-(Unity-API)]] component to a game object in your scene. The [Conductor](Conductor-%28Unity-API%29) component includes a slot for a TextAsset—if you drop a plain text file or [Stepwise XML](Stepwise-XML-Reference) file into that slot, the [Conductor](Conductor-%28Unity-API%29) will load it automatically when the scene starts. The HelloWorld scene includes an example of this usage.
 
 ## HelloWorld Scene
