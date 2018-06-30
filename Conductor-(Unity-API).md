@@ -1,5 +1,3 @@
-## Conductor
-
 To use Stepwise in your Unity project, at a minumum you'll need to add the Conductor component to a game object. It allows you to load stories, and contains the Score object, the brains of the currently loaded story.
 
 ### Public Properties
