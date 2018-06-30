@@ -1,8 +1,8 @@
-To use Stepwise in your Unity project, at a minimum you'll need to add the [[Conductor|Conductor-(Unity-API)]] component to a game object in your scene. The Conductor component includes a slot for a TextAsset—if you drop a plain text file or Stepwise XML file into that slot, the Conductor will load it automatically when the scene starts. The HelloWorld scene includes an example of this usage.
+To use Stepwise in your Unity project, at a minimum you'll need to add the [[Conductor|Conductor-(Unity-API)]] component to a game object in your scene. The [Conductor](Conductor-%28Unity-API%29) component includes a slot for a TextAsset—if you drop a plain text file or [Stepwise XML](Stepwise-XML-Reference) file into that slot, the [Conductor](Conductor-%28Unity-API%29) will load it automatically when the scene starts. The HelloWorld scene includes an example of this usage.
 
 ## HelloWorld Scene
 
-This very simple implementation of Stepwise includes a Stepwise game object with a Conductor component that is pre-filled with a simple Stepwise XML "Hello World" script. The script will be loaded automatically when the scene starts. You can also leave the Data File slot empty and load a script from code, in either plain text or Stepwise XML formats, using the Conductor object's Load methods.
+This very simple implementation of Stepwise includes a Stepwise game object with a [Conductor](Conductor-%28Unity-API%29) component that is pre-filled with a simple Stepwise XML "Hello World" script. The script will be loaded automatically when the scene starts. You can also leave the Data File slot empty and load a script from code, in either plain text or [Stepwise XML](Stepwise-XML-Reference) formats, using the [Conductor](Conductor-%28Unity-API%29) object's Load methods.
 
 That same game object also includes a StepLogger component which updates two fields in the scene's Canvas object to indicate the current status of the story and its output. Check the source of the StepLogger to see how to subscribe to important Stepwise events like OnScoreLoading, OnScorePrepared, and most important, OnStepExecuted.
 
@@ -16,6 +16,6 @@ Many of the Stepworks stories contain features which are too complex for this si
 
 In addition, the StepworksCatalog scene includes a plain text input option, to demonstrate how users can create their own simple stories. At present, the plain text parser can only create simple linear looping stories, but this will likely be expanded in future.
 
-Note that one way to create more complex stories is to visit the Stepworks website and use its Google Sheets authoring features. Every time a Google Sheets script is loaded into the Stepworks website, the Stepwise XML script that results is output to the console of the web browser. The script can be copied from there and pasted into a text file in your Unity project.
+Note that one way to create more complex stories is to visit the Stepworks website and use its [Google Sheets authoring](Creating-Stepwise-content-in-Google-Sheets) features. Every time a Google Sheets script is loaded into the Stepworks website, the [Stepwise XML](Stepwise-XML-Reference) script that results is output to the console of the web browser. The script can be copied from there and pasted into a text file in your Unity project.
 
 For more details on using Stepwise in your Unity project, check the [[Stepwise Unity API Reference|Stepwise-Unity-API-Reference]].
