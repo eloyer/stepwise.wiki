@@ -20,10 +20,8 @@ In general it is recommended that you build your Stepwise clients in as generali
 
 #### Basic commands you may want to handle
 
-Command|Description|Target|Content|Other properties
-:--|:--|:--|:--|:--
-option|Creates an interactive option the user can choose, resulting either in opening a URL or jumping to a new Sequence.|Character issuing the command |Display name of the narrate|A speech act.|Generic Character|The words to be spoken|The `tone` property indicates the expressive quality (dynamics) of the speech act.
-option|The `type` property can be either "url" or "sequence". If the latter, then the `destination` property contains the destination Sequence object.
+option|Creates an interactive option the user can choose, resulting either in opening a URL or jumping to a new Sequence.|Character issuing the command|Display name of the option|The `type` property can be either "url" or "sequence". If the latter, then the `destination` property contains the destination Sequence object.
+narrate|A speech act.|Generic Character|The words to be spoken|The `tone` property indicates the expressive quality (dynamics) of the speech act.
 setbackcolor|Sets the story's background color (your client can interpret this how you wish).|Character issuing the command|CSS color
 setforecolor|Sets the story's foreground color (your client can interpret this how you wish).|Character issuing the command |CSS color
 setmidcolor|Sets the story's middle ground color (your client can interpret this how you wish).|Character issuing the command |CSS color
