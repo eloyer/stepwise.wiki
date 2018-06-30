@@ -40,7 +40,7 @@ think|An act of thought.|Character issuing the command|The words to be thought|T
 
 #### Additional commands
 
-Some Stepworks stories may contain additional commands not listed here. These are not yet officially supported by Stepwise, but may be in common use and therefore worth supporting—it's up to you.
+Some Stepworks stories may contain additional commands not listed here. These are not yet officially supported by Stepwise, but may be in common use and therefore worth supporting in your client—it's up to you.
 
 ### User-created stories
 
