@@ -41,11 +41,11 @@ Creates a new Score object with default settings.
 
 #### new Score(string text)
 
-Creates a new Score object, attempting to parse the given string first as Stepwise XML, and then as a line-delimited plain text script.
+Creates a new [Score](Score-%28Unity-API%29) object, attempting to parse the given string first as Stepwise XML, and then as a line-delimited plain text script.
 
 #### new Score(XMLElement xml)
 
-Creates a new Score object, parsing the given XML as [Stepwise XML](Stepwise-XML-Reference).
+Creates a new [Score](Score-%28Unity-API%29) object, parsing the given XML as [Stepwise XML](Stepwise-XML-Reference).
 
 ### Public Methods
 
