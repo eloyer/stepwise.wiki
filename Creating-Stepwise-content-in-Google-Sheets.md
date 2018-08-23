@@ -188,6 +188,8 @@ The Google Sheets parser will pass through unsupported commands. For example, `$
 
 ## Specifying metadata
 
+If no metadata is specified, the name of the sheet will be used as the title of the work, and the creator of the document will be assigned the primary credit.
+
 Metadata for a story is declared in a column with the heading of "Metadata" that contains a cell in the following format (all parameters are optional):
 
 Metadata|
@@ -195,3 +197,11 @@ Metadata|
 title: [title], primaryCredits: [credits], secondaryCredits: [credits], description: description], version: [version], pulse: [beats per minute/pulses per beat/swing]|
 
 Parameter values can be enclosed in double straight quotes to preserve internal commas and colons.
+
+## Working with multiple sheets
+
+The left-most sheet is the only one that will be parsed, so it is possible to compose multiple scripts on different sheets and then quickly try them out by dragging the desired sheet into the left-most position and then reloading.
+
+## Adding comments
+
+Columns titled "instructions" or "comments" will be ignored by the parser, so they are good places to leave notes or comments to yourself or others.
