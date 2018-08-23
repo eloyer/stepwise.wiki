@@ -61,7 +61,7 @@ Singer|Piano-hidden
 It|Eb2
 be|Bb2
 gins|Eb3
- |F3
+-|F3
 to|Bb3
 tell|Gb3
 
