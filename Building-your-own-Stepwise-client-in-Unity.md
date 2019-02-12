@@ -4,6 +4,8 @@ Any Stepwise client needs to be able to do three things: load a story, trigger s
 
 The [Conductor](Conductor-%28Unity-API%29) component is the base Stepwise component, the one that handles loading stories. You can load a story into this component either by dragging a TextAsset (in either [Stepwise XML](Stepwise-XML-format] or plain text formats) into it's DataFile slot in the inspector, or by issuing a Load command on a [Conductor](Conductor-%28Unity-API%29) instance with either a TextAsset or string in [Stepwise XML](Stepwise-XML-format) or plain text formats. Plain text will be parsed into line-delimited steps.
 
+To load a story from a Google Sheets document, add the SheetsLoader component to the same game object as the Conductor, and paste the URL of the Sheets document into the Sheets URL field. Note the the the Sheets document first needs to be published using File > Publish to the web... and then the URL copied from the location bar of the browser (do not use the URL shown in the Publish to the web modal).
+
 When loading begins, the [Conductor](Conductor-%28Unity-API%29) component will fire an OnScoreLoading event. If loading is successful, the component will fire an OnScorePrepared event. See the documentation for [Conductor](Conductor-%28Unity-API%29) for examples of how to subscribe to these events.
 
 ### Triggering steps
