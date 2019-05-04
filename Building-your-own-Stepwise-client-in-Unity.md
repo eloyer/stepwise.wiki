@@ -67,8 +67,6 @@ Some Stepworks stories may contain additional commands not listed here. These ar
 
 To get the most out of Stepwise, you may want to provide a way for users to create their own stories. This can easily be accomplished by providing a text field for the user to input line-delimited text, and then loading it directly into a [Conductor](Conductor-%28Unity-API%29) component with the Load() method. Plain text stories must be linear, can not include appended or delayed steps, and can only contain one sequence, but even with these limitations your users may enjoy being able to write their own stories and see them brought to life in your project.
 
-A workflow exists for more complex authoring using [Google Sheets](Creating-Stepwise-content-in-Google-Sheets), but it is currently only available on the web at the [Stepworks website](http://step.works). Future development may involve porting the Google Sheets workflow to Unity, and/or building a title-independent custom authoring tool. If you'd like to help with either of these efforts, please [get in touch](http://step.works/index.php/contact).
-
 ### API Reference
 
 For more details on using Stepwise in your Unity project, check the [[Stepwise Unity API Reference|Stepwise-Unity-API-Reference]].
