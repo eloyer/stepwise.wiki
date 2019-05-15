@@ -42,7 +42,7 @@ GibberSynth supports [General MIDI patch names](https://www.midi.org/specificati
 To use this effect, first make sure you've made it and Gibber.lib.js available to the page:
 
 ```javascript
-<script type="text/javascript" src="js/libs/Gibber.lib.js"></script>
+<script type="text/javascript" src="js/libs/gibber.audio.lib.js"></script>
 <script type="text/javascript" src="js/effects/GibberSynth.js"></script>
 ```
 Here's a typical usage:
