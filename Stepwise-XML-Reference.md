@@ -225,6 +225,29 @@ An act of thought performed by the attributed character. Considered an inwardly 
 
 Learn about [setting the tone of speech acts](#Tone).
 
+### sample
+
+Triggers the next step from the sequence specified by id in the content, without navigating to that sequence.
+
+```xml
+<sample>singRandomNote</sample>
+```
+
+### option
+
+An interactive option offered by the attributed character. Typically represented as a button displaying the content of the step. The `type` attribute determines the kind of action to be taken when the option is selected, and the `destination` attribute identifies the end point of the action.
+
+Type|Action|Destination
+:--|:--|:--
+sequence|Jumps to the specified sequence|Sequence id
+sample|Samples the specified sequence|Sequence id
+step|Jumps to the specified step|Step id
+url|Opens the specified URL|URL
+
+```xml
+<option type="sequence" destination="newSequence">Continue</option>
+```
+
 ## Groups
 
 A collection of steps can be triggered simultaneously using the `<group>` element, which treats multiple steps as if they were one. A group can be used anywhere a step can, and can be nested.
