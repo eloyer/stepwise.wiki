@@ -245,7 +245,7 @@ step|Jumps to the specified step|Step id
 url|Opens the specified URL|URL
 
 ```xml
-<option type="sequence" destination="newSequence">Continue</option>
+<option character="alJarreau" type="sequence" destination="rainbowSequence">Look to the rainbow</option>
 ```
 
 ## Groups
